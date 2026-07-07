@@ -46,7 +46,7 @@ This project demonstrates how to Dockerize a Spring Boot application connected t
    Checks if a container named `spring-app-container` is running. If not, it removes any stopped containers with the same name and runs a new container attached to the Docker network.
 
 6. **Connectivity**  
-   The Spring Boot app connects to MySQL via hostname `mysql-container` on port 3306.
+   The Spring Boot app connects to MySQL via hostname `mysql-container` on port 3306. project update
 
 ---
 
